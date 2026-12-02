@@ -1,14 +1,10 @@
-
-
+import Saludo from "./components/Saludo";
 function App() {
-
-
-  return (
-    <main>
-      <h1>Catalago Sena</h1>
-      <p>Proyecto base listo🐿️</p>
-    </main>
-  )
+    return (
+        <main>
+            <Saludo />
+        </main>
+    );
 }
 
-export default App
+export default App;
